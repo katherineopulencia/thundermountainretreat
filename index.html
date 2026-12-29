@@ -1,389 +1,251 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thunder Mountain Retreat · Sevierville, TN Cabin</title>
-  <meta name="description" content="Book Thunder Mountain Retreat direct — a 4-bedroom Smoky Mountain cabin in Sevierville, TN with hot tub, fire pit, game room and EV charger. Sleeps 12, about 10 minutes to Dollywood.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Thunder Mountain Retreat | Sevierville cabin for 12</title>
+<meta name="description" content="A four-bedroom Smoky Mountain cabin for 12 in Sevierville, Tennessee, with a hot tub, fire pit and game room. About 10 minutes from Dollywood.">
+<meta name="theme-color" content="#f9f9f9">
+<link rel="icon" href="logo.png">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/instrument-sans.woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-
-<!-- Reusable logo + icons -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="logo" viewBox="40 40 950 520">
-      <polygon points="163,268 325,146 370,178 525,54 688,178 730,148 888,270 728,163 688,195 525,73 370,197 325,163" fill="var(--rust)"/>
-      <text x="545" y="272" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="46" font-weight="500" letter-spacing="22" fill="currentColor">THUNDER</text>
-      <g fill="var(--rust)">
-        <polygon points="64,430 122,288 152,360 140,390 122,344 92,430"/>
-        <polygon points="140,430 210,290 268,430 240,430 210,358 168,430"/>
-        <polygon points="160,404 178,404 190,430 170,430"/>
-      </g>
-      <text x="270" y="430" font-family="Cormorant Garamond, serif" font-size="172" font-weight="600" fill="currentColor" textLength="690" lengthAdjust="spacingAndGlyphs">OUNTAIN</text>
-      <line x1="113" y1="480" x2="478" y2="480" stroke="var(--rust)" stroke-width="4"/>
-      <line x1="570" y1="480" x2="915" y2="480" stroke="var(--rust)" stroke-width="4"/>
-      <path fill="var(--rust)" d="M524 448 l-10 15 h6 l-9 13 h7 l-10 14 h14 v11 h4 v-11 h14 l-10 -14 h7 l-9 -13 h6 z"/>
-      <text x="525" y="552" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="48" font-weight="500" letter-spacing="40" fill="currentColor">RETREAT</text>
-    </symbol>
-    <symbol id="tree" viewBox="0 0 28 54"><path d="M14 0 L4 15 h6 L1 28 h7 L-1 42 h13 v12 h4 V42 h13 L20 28 h7 L18 15 h6 Z" fill="currentColor"/></symbol>
-    <symbol id="ridge" viewBox="0 0 720 120"><polyline points="0,118 160,4 205,38 360,-86 523,38 565,8 720,120" transform="translate(0,90) scale(1,.55)" fill="none" stroke="currentColor" stroke-width="10" stroke-miterlimit="10"/></symbol>
-    <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z" fill="currentColor"/></symbol>
-  </defs>
-</svg>
-
-<!-- ============ HEADER ============ -->
-<header class="site-header" id="top">
-  <div class="container header-inner">
-    <a href="#top" class="brand" aria-label="Thunder Mountain Retreat home">
-      <svg class="brand-logo"><use href="#logo"/></svg>
-    </a>
-    <nav class="main-nav" aria-label="Main">
-      <a href="#retreat">The Retreat</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#sleeping">Rooms</a>
-      <a href="#amenities">Amenities</a>
-      <a href="#area">The Area</a>
-      <a href="#reviews">Reviews</a>
-    </nav>
-    <a href="#book" class="btn btn-rust btn-sm header-cta">Book Direct</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <a class="logo" href="#top" aria-label="Thunder Mountain Retreat, back to top"><img src="logo.png" width="1028" height="622" alt="Thunder Mountain Retreat"></a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="#floors">Floors and beds</a>
+    <a href="#outside">Outside</a>
+    <a href="#photos">Photos</a>
+    <a href="#nearby">Nearby</a>
+    <a href="#know">Good to know</a>
+  </nav>
+  <a class="button" href="#book" data-book>Check dates</a>
 </header>
 
-<main>
-
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <img class="hero-img" src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/fb1351d1-7c42-4273-ad4c-c100a5a9ee05.jpeg?im_w=1920" alt="Thunder Mountain Retreat wrapped in peak fall color from above">
-  <div class="hero-shade"></div>
-  <div class="container hero-content">
-    <p class="eyebrow light">Sevierville · Great Smoky Mountains</p>
-    <h1>Where the ridgelines<br><em>turn to gold.</em></h1>
-    <p class="hero-sub">A four-bedroom mountainside cabin for families and friends — hot tub, fire pit, game room and layered Smoky Mountain views, about ten minutes from Dollywood.</p>
-    <div class="hero-actions">
-      <a href="#book" class="btn btn-rust">Check Availability</a>
-      <a href="#gallery" class="btn btn-ghost">View the Cabin</a>
-    </div>
-  </div>
-
-  <!-- Booking bar (design only) -->
-  <form class="booking-bar container" id="book" onsubmit="return false">
-    <div class="field">
-      <label for="checkin">Check in</label>
-      <input id="checkin" type="text" placeholder="Add date" readonly>
-    </div>
-    <div class="field">
-      <label for="checkout">Check out</label>
-      <input id="checkout" type="text" placeholder="Add date" readonly>
-    </div>
-    <div class="field">
-      <label for="guests">Guests</label>
-      <select id="guests">
-        <option>2 guests</option><option>4 guests</option><option>6 guests</option>
-        <option>8 guests</option><option>10 guests</option><option>12 guests</option>
-      </select>
-    </div>
-    <button class="btn btn-rust booking-btn" type="submit">Check Rates</button>
-    <p class="booking-note">Best rate guaranteed when you book direct — no platform service fees.</p>
-  </form>
+<main id="main">
+<section class="opening">
+  <h1>A Smoky Mountain <span>cabin for twelve</span></h1>
+  <p>Four bedrooms, a hot tub and a fire pit in Sevierville, about 10 minutes from Dollywood. Your group has the whole place.</p>
+  <a class="button" href="#book" data-book>Check dates</a>
+  <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1440 1440w" sizes="100vw" width="1200" height="800" alt="Covered deck with a blue sectional and fire table, looking out over the trees and hills" fetchpriority="high">
 </section>
 
-<!-- ============ QUICK FACTS ============ -->
-<section class="facts">
-  <div class="container facts-grid">
-    <div class="fact"><span class="fact-num">12</span><span class="fact-label">Guests</span></div>
-    <div class="fact"><span class="fact-num">4</span><span class="fact-label">Bedrooms</span></div>
-    <div class="fact"><span class="fact-num">9</span><span class="fact-label">Beds</span></div>
-    <div class="fact"><span class="fact-num">4</span><span class="fact-label">Baths</span></div>
-    <div class="fact"><span class="fact-num">5.0<svg class="fact-star"><use href="#star"/></svg></span><span class="fact-label">Guest Rating</span></div>
+<section class="floors" id="floors">
+  <h2>Pick a floor, see who sleeps where</h2>
+  <div class="tabs" role="tablist" aria-label="Floors">
+    <button type="button" role="tab" id="tab-main" aria-controls="floor-main" aria-selected="true">Main floor</button>
+    <button type="button" role="tab" id="tab-upper" aria-controls="floor-upper" aria-selected="false" tabindex="-1">Upper floor</button>
+    <button type="button" role="tab" id="tab-lower" aria-controls="floor-lower" aria-selected="false" tabindex="-1">Lower floor</button>
   </div>
-</section>
-
-<!-- ============ THE RETREAT ============ -->
-<section class="section retreat" id="retreat">
-  <div class="container split">
-    <div class="split-text">
-      <p class="eyebrow">The Retreat</p>
-      <h2>Built for the trips<br>everyone remembers.</h2>
-      <div class="tree-rule left"><span></span><svg><use href="#tree"/></svg><span></span></div>
-      <p>Thunder Mountain Retreat sits on a Sevierville mountainside, made for multi-family trips, reunions, friends' weekends and holiday gatherings of up to twelve. Three king suites and a six-bed bunk room give every family its own space, while the game room, hot tub and fire pit keep every age busy.</p>
-      <p>Evenings end outside: soak in the hot tub, light the fire pit and watch the ridgelines change color. In fall the hills glow orange and gold; in December the living room gets a decorated tree.</p>
-      <p class="muted-note">Paved road and paved parking for four vehicles. The main level has a king suite and full bath for anyone who'd rather skip the stairs.</p>
-    </div>
-    <div class="split-media">
-      <img class="img-main" src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d24f6b37-ad66-4148-ac96-941d1d3be7e6.jpeg?im_w=1200" alt="Living room with fireplace and Christmas tree">
-      <img class="img-inset" src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/3d6da9b0-c5f3-4554-87e7-6facb38c28c8.jpeg?im_w=720" alt="Fire pit under string lights">
-    </div>
-  </div>
-</section>
-
-<!-- ============ HIGHLIGHTS ============ -->
-<section class="section highlights">
-  <div class="container">
-    <div class="section-head center">
-      <p class="eyebrow">Signature Features</p>
-      <h2>Mountain days, unhurried nights</h2>
-      <div class="tree-rule"><span></span><svg><use href="#tree"/></svg><span></span></div>
-    </div>
-    <div class="feature-grid">
-      <article class="feature">
-        <div class="feature-img"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f2628001-dbf9-4236-99cb-72d30bd4c024.jpeg?im_w=720" alt="Hot tub on the deck at night"></div>
-        <h3>6-Person Hot Tub</h3>
-        <p>Right at the rail of the covered deck, with an unobstructed mountain view and egg chairs between rounds.</p>
-      </article>
-      <article class="feature">
-        <div class="feature-img"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/4febdbb1-8b27-4e03-82b2-bc947c5f52f8.jpeg?im_w=720" alt="Fire pit with Adirondack chairs"></div>
-        <h3>Fire Pit &amp; Fire Table</h3>
-        <p>Adirondack chairs under string lights, a covered deck with a fire table, and a BBQ grill for dinner al fresco.</p>
-      </article>
-      <article class="feature">
-        <div class="feature-img"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=720" alt="Game room with pool table and arcade"></div>
-        <h3>Game Room</h3>
-        <p>Pool table, arcade cabinets and board games — rainy days turn into the best days of the trip.</p>
-      </article>
-      <article class="feature">
-        <div class="feature-img"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/dc0e649a-7555-4a25-a286-478cea2bbce1.jpeg?im_w=720" alt="Autel EV charger by the driveway"></div>
-        <h3>EV Charger On Site</h3>
-        <p>An Autel charger mounted by the driveway, so you arrive, plug in and forget about range for the week.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PULL QUOTE / PARALLAX ============ -->
-<section class="band" style="--band-img:url('https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1c644ff8-f941-4b62-8d28-f3680f45c7cd.jpeg?im_w=1920')">
-  <div class="band-shade"></div>
-  <div class="container band-content">
-    <svg class="band-ridge"><use href="#ridge"/></svg>
-    <blockquote>“Bring your coffee out before anyone else is awake — fall color is creeping across the mountains, and you've got the best seat.”</blockquote>
-  </div>
-</section>
-
-<!-- ============ GALLERY ============ -->
-<section class="section gallery-section" id="gallery">
-  <div class="container">
-    <div class="section-head split-head">
-      <div>
-        <p class="eyebrow">Gallery</p>
-        <h2>Take a look inside</h2>
+      <div class="floor" id="floor-main" role="tabpanel" aria-labelledby="tab-main">
+        <p class="floor-intro">You walk in here. It has a king suite, so anyone who wants to skip the stairs can.</p>
+        <div class="floor-view">
+          <div class="plan">
+            <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/8ba239a7-4b2a-4e06-b001-2a499fd4239b.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/8ba239a7-4b2a-4e06-b001-2a499fd4239b.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/8ba239a7-4b2a-4e06-b001-2a499fd4239b.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/8ba239a7-4b2a-4e06-b001-2a499fd4239b.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/8ba239a7-4b2a-4e06-b001-2a499fd4239b.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/8ba239a7-4b2a-4e06-b001-2a499fd4239b.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 55vw" width="1200" height="800" alt="Floor plan of the main floor" loading="lazy" decoding="async">
+            <span class="pin is-on" data-room="0" style="--x:24%;--y:34%" aria-hidden="true">King suite</span>
+            <span class="pin" data-room="1" style="--x:47%;--y:36%" aria-hidden="true">Kitchen</span>
+            <span class="pin" data-room="2" style="--x:70%;--y:56%" aria-hidden="true">Living room</span>
+            <span class="pin" data-room="3" style="--x:48%;--y:74%" aria-hidden="true">Dining table</span>
+            <span class="pin" data-room="4" style="--x:70%;--y:27%" aria-hidden="true">Covered deck</span>
+          </div>
+          <div class="room-photos">
+            <figure data-room="0" class="is-on"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="King suite, main floor" loading="lazy" decoding="async"><figcaption>King bed with its own full bath, on the entry floor.</figcaption></figure>
+            <figure data-room="1"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f997ae91-b037-457a-b4f5-c6dabeb0c3b4.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f997ae91-b037-457a-b4f5-c6dabeb0c3b4.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f997ae91-b037-457a-b4f5-c6dabeb0c3b4.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f997ae91-b037-457a-b4f5-c6dabeb0c3b4.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f997ae91-b037-457a-b4f5-c6dabeb0c3b4.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f997ae91-b037-457a-b4f5-c6dabeb0c3b4.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Kitchen, main floor" loading="lazy" decoding="async"><figcaption>A full kitchen with a long island, bar stools and a coffee bar.</figcaption></figure>
+            <figure data-room="2"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Living room, main floor" loading="lazy" decoding="async"><figcaption>Seats around the indoor fireplace, open to the kitchen.</figcaption></figure>
+            <figure data-room="3"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Dining table, main floor" loading="lazy" decoding="async"><figcaption>The indoor table, next to the kitchen and living room.</figcaption></figure>
+            <figure data-room="4"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Covered deck, main floor" loading="lazy" decoding="async"><figcaption>A sectional and fire table under the roof, with a dining table along the rail.</figcaption></figure>
+          </div>
+        </div>
+        <div class="rooms" role="group" aria-label="Rooms on the main floor">
+          <button type="button" data-room="0" aria-pressed="true">King suite</button>
+          <button type="button" data-room="1" aria-pressed="false">Kitchen</button>
+          <button type="button" data-room="2" aria-pressed="false">Living room</button>
+          <button type="button" data-room="3" aria-pressed="false">Dining table</button>
+          <button type="button" data-room="4" aria-pressed="false">Covered deck</button>
+        </div>
       </div>
-      <a href="#gallery" class="link-arrow">View all 61 photos <span>→</span></a>
-    </div>
-    <div class="gallery">
-      <figure class="g g-tall"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/3e4c8827-81c6-4212-b7ce-55cce373892d.jpeg?im_w=1200" alt="Cabin exterior in fall"></figure>
-      <figure class="g"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=720" alt="Deck sectional with fire table"></figure>
-      <figure class="g"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/b42db2b4-ddd8-4d44-ac37-5b183f84bc79.jpeg?im_w=720" alt="Open kitchen"></figure>
-      <figure class="g g-wide"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=1200" alt="Living room with fireplace"></figure>
-      <figure class="g"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=720" alt="Dining table"></figure>
-      <figure class="g"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/be251dee-b8fd-43ff-a01c-c16d053962df.jpeg?im_w=720" alt="Outdoor dining on the deck"></figure>
-      <figure class="g g-wide"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=1200" alt="Soaking tub"></figure>
-      <figure class="g g-wide g-more">
-        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/6afaeb09-273a-44d5-a1cd-5ce7bf843b93.jpeg?im_w=1200" alt="Hand-built staircase">
-        <figcaption><span>+53</span>more photos</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SLEEPING ============ -->
-<section class="section sleeping" id="sleeping">
-  <div class="container">
-    <div class="section-head center">
-      <p class="eyebrow">Where You'll Sleep</p>
-      <h2>A suite for every family</h2>
-      <div class="tree-rule"><span></span><svg><use href="#tree"/></svg><span></span></div>
-      <p class="lead">Three king suites, each with a private bath, plus a bunk room that sleeps six.</p>
-    </div>
-    <div class="room-grid">
-      <article class="room">
-        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=720" alt="Main level king suite">
-        <div class="room-body">
-          <span class="room-level">Main Level</span>
-          <h3>King Suite</h3>
-          <p>French doors to the deck and a private full bath — no stairs needed.</p>
+      <div class="floor" id="floor-upper" role="tabpanel" aria-labelledby="tab-upper" hidden>
+        <p class="floor-intro">One king suite has this floor to itself.</p>
+        <div class="floor-view">
+          <div class="plan">
+            <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/08577f7b-9149-4cad-8686-d6104fa2dd2f.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/08577f7b-9149-4cad-8686-d6104fa2dd2f.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/08577f7b-9149-4cad-8686-d6104fa2dd2f.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/08577f7b-9149-4cad-8686-d6104fa2dd2f.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/08577f7b-9149-4cad-8686-d6104fa2dd2f.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/08577f7b-9149-4cad-8686-d6104fa2dd2f.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 55vw" width="1200" height="800" alt="Floor plan of the upper floor" loading="lazy" decoding="async">
+            <span class="pin is-on" data-room="0" style="--x:63%;--y:56%" aria-hidden="true">King suite</span>
+            <span class="pin" data-room="1" style="--x:33%;--y:51%" aria-hidden="true">Soaking tub</span>
+            <span class="pin" data-room="2" style="--x:55%;--y:23%" aria-hidden="true">Deck</span>
+            <span class="pin" data-room="3" style="--x:50%;--y:86%" aria-hidden="true">Workspace</span>
+          </div>
+          <div class="room-photos">
+            <figure data-room="0" class="is-on"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="King suite, upper floor" loading="lazy" decoding="async"><figcaption>King bed, an armchair and French doors to the deck.</figcaption></figure>
+            <figure data-room="1"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Soaking tub, upper floor" loading="lazy" decoding="async"><figcaption>The suite’s bath has a soaking tub and a separate shower.</figcaption></figure>
+            <figure data-room="2"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1c644ff8-f941-4b62-8d28-f3680f45c7cd.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1c644ff8-f941-4b62-8d28-f3680f45c7cd.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1c644ff8-f941-4b62-8d28-f3680f45c7cd.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1c644ff8-f941-4b62-8d28-f3680f45c7cd.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1c644ff8-f941-4b62-8d28-f3680f45c7cd.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1c644ff8-f941-4b62-8d28-f3680f45c7cd.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Deck, upper floor" loading="lazy" decoding="async"><figcaption>Two chairs facing the trees.</figcaption></figure>
+            <figure data-room="3"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5a6166a2-643a-452f-9ea7-d6ba8b6f4ca6.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5a6166a2-643a-452f-9ea7-d6ba8b6f4ca6.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5a6166a2-643a-452f-9ea7-d6ba8b6f4ca6.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5a6166a2-643a-452f-9ea7-d6ba8b6f4ca6.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5a6166a2-643a-452f-9ea7-d6ba8b6f4ca6.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5a6166a2-643a-452f-9ea7-d6ba8b6f4ca6.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Workspace, upper floor" loading="lazy" decoding="async"><figcaption>A desk and reading chair in the loft at the top of the stairs.</figcaption></figure>
+          </div>
         </div>
-      </article>
-      <article class="room">
-        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/07930d20-8769-4426-8fe5-95cab82df00c.jpeg?im_w=720" alt="Upper level king suite">
-        <div class="room-body">
-          <span class="room-level">Upper Level</span>
-          <h3>King Suite + Soaking Tub</h3>
-          <p>A private wing behind a barn door, with a deep soaking tub and loft workspace.</p>
+        <div class="rooms" role="group" aria-label="Rooms on the upper floor">
+          <button type="button" data-room="0" aria-pressed="true">King suite</button>
+          <button type="button" data-room="1" aria-pressed="false">Soaking tub</button>
+          <button type="button" data-room="2" aria-pressed="false">Deck</button>
+          <button type="button" data-room="3" aria-pressed="false">Workspace</button>
         </div>
-      </article>
-      <article class="room">
-        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=720" alt="Lower level king suite">
-        <div class="room-body">
-          <span class="room-level">Lower Level</span>
-          <h3>King Suite</h3>
-          <p>Steps from the game room and hot tub deck, with its own full bath.</p>
+      </div>
+      <div class="floor" id="floor-lower" role="tabpanel" aria-labelledby="tab-lower" hidden>
+        <p class="floor-intro">Games, bunks and the hot tub are all down here.</p>
+        <div class="floor-view">
+          <div class="plan">
+            <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/020066fe-cae4-41de-a5c2-234e64674fe2.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/020066fe-cae4-41de-a5c2-234e64674fe2.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/020066fe-cae4-41de-a5c2-234e64674fe2.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/020066fe-cae4-41de-a5c2-234e64674fe2.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/020066fe-cae4-41de-a5c2-234e64674fe2.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/020066fe-cae4-41de-a5c2-234e64674fe2.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 55vw" width="1200" height="800" alt="Floor plan of the lower floor" loading="lazy" decoding="async">
+            <span class="pin is-on" data-room="0" style="--x:63%;--y:37%" aria-hidden="true">Hot tub</span>
+            <span class="pin" data-room="1" style="--x:68%;--y:66%" aria-hidden="true">Bunk room</span>
+            <span class="pin" data-room="2" style="--x:44%;--y:71%" aria-hidden="true">Game room</span>
+            <span class="pin" data-room="3" style="--x:22%;--y:42%" aria-hidden="true">King suite</span>
+            <span class="pin" data-room="4" style="--x:48%;--y:37%" aria-hidden="true">Second living room</span>
+          </div>
+          <div class="room-photos">
+            <figure data-room="0" class="is-on"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f2628001-dbf9-4236-99cb-72d30bd4c024.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f2628001-dbf9-4236-99cb-72d30bd4c024.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f2628001-dbf9-4236-99cb-72d30bd4c024.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f2628001-dbf9-4236-99cb-72d30bd4c024.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f2628001-dbf9-4236-99cb-72d30bd4c024.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/f2628001-dbf9-4236-99cb-72d30bd4c024.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Hot tub, lower floor" loading="lazy" decoding="async"><figcaption>A six-person tub on the covered deck, looking into the trees.</figcaption></figure>
+            <figure data-room="1"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/a0fef619-b2dc-4810-bea4-c40560bb9ef3.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/a0fef619-b2dc-4810-bea4-c40560bb9ef3.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/a0fef619-b2dc-4810-bea4-c40560bb9ef3.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/a0fef619-b2dc-4810-bea4-c40560bb9ef3.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/a0fef619-b2dc-4810-bea4-c40560bb9ef3.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/a0fef619-b2dc-4810-bea4-c40560bb9ef3.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Bunk room, lower floor" loading="lazy" decoding="async"><figcaption>Three twin-over-twin bunks for six, with a private bath.</figcaption></figure>
+            <figure data-room="2"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/26487677-5e86-406d-ae69-429eb32c3ef5.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/26487677-5e86-406d-ae69-429eb32c3ef5.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/26487677-5e86-406d-ae69-429eb32c3ef5.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/26487677-5e86-406d-ae69-429eb32c3ef5.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/26487677-5e86-406d-ae69-429eb32c3ef5.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/26487677-5e86-406d-ae69-429eb32c3ef5.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Game room, lower floor" loading="lazy" decoding="async"><figcaption>Pool table and arcade games.</figcaption></figure>
+            <figure data-room="3"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="King suite, lower floor" loading="lazy" decoding="async"><figcaption>King bed with its own full bath.</figcaption></figure>
+            <figure data-room="4"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 40vw" width="1200" height="800" alt="Second living room, lower floor" loading="lazy" decoding="async"><figcaption>A second sectional and TV, beside the game room.</figcaption></figure>
+          </div>
         </div>
-      </article>
-      <article class="room">
-        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/026ab0ef-721d-4af4-9933-43b6ca5de7f9.jpeg?im_w=720" alt="Bunk room">
-        <div class="room-body">
-          <span class="room-level">Lower Level</span>
-          <h3>Bunk Room · Sleeps 6</h3>
-          <p>Three twin-over-twin bunks, a TV and a private bath just for the kids.</p>
+        <div class="rooms" role="group" aria-label="Rooms on the lower floor">
+          <button type="button" data-room="0" aria-pressed="true">Hot tub</button>
+          <button type="button" data-room="1" aria-pressed="false">Bunk room</button>
+          <button type="button" data-room="2" aria-pressed="false">Game room</button>
+          <button type="button" data-room="3" aria-pressed="false">King suite</button>
+          <button type="button" data-room="4" aria-pressed="false">Second living room</button>
         </div>
-      </article>
-    </div>
+      </div>
+</section>
+
+<section class="beds" aria-labelledby="beds-title">
+  <h2 id="beds-title">How all twelve sleep</h2>
+  <table role="table">
+    <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Bedroom</th><th role="columnheader" scope="col">Floor</th><th role="columnheader" scope="col">Bed</th><th role="columnheader" scope="col">Sleeps</th></tr></thead>
+    <tbody role="rowgroup">
+      <tr role="row"><th role="rowheader" scope="row">King suite</th><td role="cell">Main</td><td role="cell">1 king</td><td role="cell">2</td></tr>
+      <tr role="row"><th role="rowheader" scope="row">King suite with tub</th><td role="cell">Upper</td><td role="cell">1 king</td><td role="cell">2</td></tr>
+      <tr role="row"><th role="rowheader" scope="row">King suite</th><td role="cell">Lower</td><td role="cell">1 king</td><td role="cell">2</td></tr>
+      <tr role="row"><th role="rowheader" scope="row">Bunk room</th><td role="cell">Lower</td><td role="cell">3 twin-over-twin bunks</td><td role="cell">6</td></tr>
+    </tbody>
+  </table>
+  <p>Every bedroom has its own bath.</p>
+</section>
+
+<section class="outside" id="outside">
+  <h2>Evenings happen outside</h2>
+  <figure class="big"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 100vw, 66vw" width="1200" height="800" alt="Fire pit ringed with Adirondack chairs beside the cabin" loading="lazy" decoding="async"><figcaption>Adirondack chairs around the fire pit. Bring firewood and fire starters; both are sold nearby. The pit closes during local burn bans.</figcaption></figure>
+  <figure class="small"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 70vw, 30vw" width="1200" height="800" alt="Hot tub on the covered deck with hanging egg chairs" loading="lazy" decoding="async"><figcaption>The hot tub fits six and stays under cover. Guests under 16 need an adult with them.</figcaption></figure>
+</section>
+
+<section class="inside">
+  <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=1440 1440w" sizes="100vw" width="1200" height="800" alt="Game room with a blue pool table and two arcade cabinets" loading="lazy" decoding="async">
+  <div>
+    <h2>Rain plan: pool and arcade</h2>
+    <p>Board games, children’s books and toys are here too, plus a second living room next door so the grown-ups can watch something else.</p>
   </div>
 </section>
 
-<!-- ============ AMENITIES ============ -->
-<section class="section amenities" id="amenities">
-  <div class="container split amenities-split">
-    <div>
-      <p class="eyebrow light">Amenities</p>
-      <h2>Everything's ready<br>before you are.</h2>
-      <div class="tree-rule left light"><span></span><svg><use href="#tree"/></svg><span></span></div>
-      <p>Stocked, thoughtful and family-friendly — from the coffee bar to the Pack 'n Play.</p>
-      <a href="#amenities" class="link-arrow light">See all amenities <span>→</span></a>
-    </div>
-    <ul class="amenity-list">
-      <li>6-person hot tub</li>
-      <li>Fire pit &amp; fire table</li>
-      <li>Pool table &amp; arcade</li>
-      <li>Autel EV charger</li>
-      <li>Coffee bar &amp; full kitchen</li>
-      <li>BBQ grill &amp; outdoor dining</li>
-      <li>Smart TVs &amp; fireplace</li>
-      <li>Dedicated workspace</li>
-      <li>Washer &amp; dryer</li>
-      <li>Pack 'n Play &amp; high chair</li>
-      <li>Paved parking for 4</li>
-      <li>Smart-lock self check-in</li>
-    </ul>
+<section class="supplied">
+  <h2>What’s already here</h2>
+  <ul>
+    <li><b>For the kitchen</b> Dishes, cooking basics, wine glasses, dishwasher, coffee bar and a grill with utensils</li>
+    <li><b>For little ones</b> Pack ’n Play and high chair</li>
+    <li><b>For the car</b> Autel EV charger and free paved parking for four vehicles</li>
+    <li><b>For everyone</b> Bedding, towels, washer and dryer, smart TVs and Starlink WiFi</li>
+  </ul>
+</section>
+
+<section class="photos" id="photos">
+  <h2>Look around</h2>
+  <div class="strip" tabindex="0" role="group" aria-label="Cabin photos, scroll sideways">
+    <button type="button" data-photo="0" aria-label="Enlarge photo: Front of the cabin with its paved parking area"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/257f0593-b1b3-4276-9fe0-0f5e434c97b1.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/257f0593-b1b3-4276-9fe0-0f5e434c97b1.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/257f0593-b1b3-4276-9fe0-0f5e434c97b1.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/257f0593-b1b3-4276-9fe0-0f5e434c97b1.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/257f0593-b1b3-4276-9fe0-0f5e434c97b1.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/257f0593-b1b3-4276-9fe0-0f5e434c97b1.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Front of the cabin with its paved parking area" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="1" aria-label="Enlarge photo: The cabin among fall trees with mountains behind"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/3e4c8827-81c6-4212-b7ce-55cce373892d.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/3e4c8827-81c6-4212-b7ce-55cce373892d.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/3e4c8827-81c6-4212-b7ce-55cce373892d.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/3e4c8827-81c6-4212-b7ce-55cce373892d.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/3e4c8827-81c6-4212-b7ce-55cce373892d.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/3e4c8827-81c6-4212-b7ce-55cce373892d.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="The cabin among fall trees with mountains behind" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="2" aria-label="Enlarge photo: Covered deck with sectional and fire table"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Covered deck with sectional and fire table" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="3" aria-label="Enlarge photo: Living room with fireplace and leather chairs"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/09083f9b-99ac-4c6c-85a5-17d0a8216f6a.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Living room with fireplace and leather chairs" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="4" aria-label="Enlarge photo: Kitchen with navy cabinets and island"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/b42db2b4-ddd8-4d44-ac37-5b183f84bc79.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/b42db2b4-ddd8-4d44-ac37-5b183f84bc79.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/b42db2b4-ddd8-4d44-ac37-5b183f84bc79.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/b42db2b4-ddd8-4d44-ac37-5b183f84bc79.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/b42db2b4-ddd8-4d44-ac37-5b183f84bc79.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/b42db2b4-ddd8-4d44-ac37-5b183f84bc79.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Kitchen with navy cabinets and island" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="5" aria-label="Enlarge photo: Bar stools at the kitchen island"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/87f740b3-62ed-4535-a0c3-403218ef204d.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/87f740b3-62ed-4535-a0c3-403218ef204d.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/87f740b3-62ed-4535-a0c3-403218ef204d.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/87f740b3-62ed-4535-a0c3-403218ef204d.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/87f740b3-62ed-4535-a0c3-403218ef204d.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/87f740b3-62ed-4535-a0c3-403218ef204d.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Bar stools at the kitchen island" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="6" aria-label="Enlarge photo: Dining table with bench"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/9f65b740-e64e-4498-882b-fc749f893723.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Dining table with bench" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="7" aria-label="Enlarge photo: King suite on the main floor"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/d65e3fce-d90b-41a7-a449-bdaf7a0a9b8b.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="King suite on the main floor" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="8" aria-label="Enlarge photo: King suite on the upper floor"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/78eb45ce-8581-43c4-99f9-55393e6a718f.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="King suite on the upper floor" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="9" aria-label="Enlarge photo: Upper suite with sloped ceiling and armchair"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/422f94dd-49a5-4d82-919e-e4e4a25997dd.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/422f94dd-49a5-4d82-919e-e4e4a25997dd.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/422f94dd-49a5-4d82-919e-e4e4a25997dd.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/422f94dd-49a5-4d82-919e-e4e4a25997dd.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/422f94dd-49a5-4d82-919e-e4e4a25997dd.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/422f94dd-49a5-4d82-919e-e4e4a25997dd.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Upper suite with sloped ceiling and armchair" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="10" aria-label="Enlarge photo: Soaking tub and shower on the upper floor"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/ef61deb1-986a-4799-bc97-36375336b461.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Soaking tub and shower on the upper floor" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="11" aria-label="Enlarge photo: King suite on the lower floor"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1cd6ffa6-aa96-4f33-8ec4-5ca35caf73a6.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="King suite on the lower floor" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="12" aria-label="Enlarge photo: Bunk room with twin-over-twin bunks"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/026ab0ef-721d-4af4-9933-43b6ca5de7f9.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/026ab0ef-721d-4af4-9933-43b6ca5de7f9.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/026ab0ef-721d-4af4-9933-43b6ca5de7f9.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/026ab0ef-721d-4af4-9933-43b6ca5de7f9.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/026ab0ef-721d-4af4-9933-43b6ca5de7f9.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/026ab0ef-721d-4af4-9933-43b6ca5de7f9.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Bunk room with twin-over-twin bunks" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="13" aria-label="Enlarge photo: Game room with pool table and arcade games"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/992a2c78-e65a-4939-a73b-738f579dcaf8.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Game room with pool table and arcade games" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="14" aria-label="Enlarge photo: Second living room"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1980bbbe-b6af-4c3c-9e06-1374add930c8.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Second living room" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="15" aria-label="Enlarge photo: Hot tub and hanging egg chairs"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/5b3ea056-180f-4da1-babf-d7afd88b91e3.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Hot tub and hanging egg chairs" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="16" aria-label="Enlarge photo: Outdoor dining table on the deck"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c9af146e-efbc-48f7-b8d6-988536688838.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c9af146e-efbc-48f7-b8d6-988536688838.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c9af146e-efbc-48f7-b8d6-988536688838.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c9af146e-efbc-48f7-b8d6-988536688838.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c9af146e-efbc-48f7-b8d6-988536688838.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c9af146e-efbc-48f7-b8d6-988536688838.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Outdoor dining table on the deck" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="17" aria-label="Enlarge photo: Fire pit with Adirondack chairs beside the cabin"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/c5fe8d08-bbe0-4d14-9ef6-3f2ca4407bac.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Fire pit with Adirondack chairs beside the cabin" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="18" aria-label="Enlarge photo: Fire pit area and grill"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/4febdbb1-8b27-4e03-82b2-bc947c5f52f8.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/4febdbb1-8b27-4e03-82b2-bc947c5f52f8.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/4febdbb1-8b27-4e03-82b2-bc947c5f52f8.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/4febdbb1-8b27-4e03-82b2-bc947c5f52f8.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/4febdbb1-8b27-4e03-82b2-bc947c5f52f8.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/4febdbb1-8b27-4e03-82b2-bc947c5f52f8.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="Fire pit area and grill" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="19" aria-label="Enlarge photo: EV charger on the side of the cabin"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/dc0e649a-7555-4a25-a286-478cea2bbce1.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/dc0e649a-7555-4a25-a286-478cea2bbce1.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/dc0e649a-7555-4a25-a286-478cea2bbce1.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/dc0e649a-7555-4a25-a286-478cea2bbce1.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/dc0e649a-7555-4a25-a286-478cea2bbce1.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/dc0e649a-7555-4a25-a286-478cea2bbce1.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="EV charger on the side of the cabin" loading="lazy" decoding="async"></button>
+    <button type="button" data-photo="20" aria-label="Enlarge photo: The cabin from above in fall"><img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/fb1351d1-7c42-4273-ad4c-c100a5a9ee05.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/fb1351d1-7c42-4273-ad4c-c100a5a9ee05.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/fb1351d1-7c42-4273-ad4c-c100a5a9ee05.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/fb1351d1-7c42-4273-ad4c-c100a5a9ee05.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/fb1351d1-7c42-4273-ad4c-c100a5a9ee05.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/fb1351d1-7c42-4273-ad4c-c100a5a9ee05.jpeg?im_w=1440 1440w" sizes="(max-width: 860px) 78vw, 460px" width="1200" height="800" alt="The cabin from above in fall" loading="lazy" decoding="async"></button>
+  </div>
+  <button type="button" class="text-button" data-photo="0">Open all 21 photos</button>
+</section>
+
+<section class="nearby" id="nearby">
+  <h2>Ten minutes from Dollywood</h2>
+  <ul>
+    <li style="--m:10"><span>Dollywood</span><b>10 min</b></li>
+    <li style="--m:15"><span>Pigeon Forge Parkway</span><b>15 min</b></li>
+    <li style="--m:15"><span>The Island in Pigeon Forge</span><b>15 min</b></li>
+    <li style="--m:15"><span>Tanger Outlets Sevierville</span><b>15 min</b></li>
+    <li style="--m:25"><span>Anakeesta</span><b>25 min</b></li>
+    <li style="--m:30"><span>Downtown Gatlinburg</span><b>30 min</b></li>
+    <li style="--m:30"><span>Great Smoky Mountains National Park</span><b>30 min</b></li>
+    <li style="--m:45"><span>Knoxville airport (TYS)</span><b>45 min</b></li>
+  </ul>
+  <p>Approximate driving times from the cabin.</p>
+</section>
+
+<section class="words">
+  <blockquote><p>“We had a very enjoyable time at your beautiful cabin. It was clean and comfortable! Lots of sitting room! Really enjoyed the beautiful view of the mountains!”</p><footer>Karen, August 2026</footer></blockquote>
+  <p>Rated 4.89 out of 5 from 18 reviews on Airbnb, as of December 29, 2026.</p>
+</section>
+
+<section class="know" id="know">
+  <h2>Good to know before you book</h2>
+  <div>
+    <details open><summary>Check-in and checkout</summary><p>Check-in is 4 PM and checkout is 10 AM. You let yourselves in with a keyless code, sent 48 hours before you arrive. There is no host on site.</p></details>
+    <details><summary>House rules</summary><ul><li>Up to 12 guests, all registered on the booking</li><li>The person booking must be at least 25 and stay the whole time</li><li>No pets, smoking inside, parties or events</li><li>Quiet hours are 10 PM to 8 AM</li></ul></details>
+    <details><summary>ID and rental agreement</summary><p>Before check-in, the person booking provides a government photo ID or completes our identity check, and signs a rental agreement. We send both after you book.</p></details>
+    <details><summary>Stairs, roads and winter</summary><p>The cabin has three floors joined by stairs. The main floor has a king suite and full bath. Roads are paved; we recommend four-wheel or all-wheel drive in winter.</p></details>
+    <details><summary>Cameras and wildlife</summary><p>There are security cameras outside the cabin. Bears are active in the area, so keep food indoors and use the bear-proof trash cans.</p></details>
+    <details><summary>Refunds</summary><p>There are no refunds for weather, power or WiFi outages, or road conditions. We recommend travel insurance.</p></details>
   </div>
 </section>
 
-<!-- ============ THE AREA ============ -->
-<section class="section area" id="area">
-  <div class="container split area-split">
-    <div class="area-media">
-      <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/caa0433f-e3cf-4c27-a6c7-30a5fb6e2669.jpeg?im_w=1200" alt="Anakeesta treetop walkways">
-    </div>
-    <div>
-      <p class="eyebrow">The Area</p>
-      <h2>Close to everything,<br>away from it all.</h2>
-      <div class="tree-rule left"><span></span><svg><use href="#tree"/></svg><span></span></div>
-      <ul class="distance-list">
-        <li><span>Dollywood</span><b>10 min</b></li>
-        <li><span>Pigeon Forge Parkway</span><b>15 min</b></li>
-        <li><span>The Island in Pigeon Forge</span><b>15 min</b></li>
-        <li><span>Tanger Outlets Sevierville</span><b>15 min</b></li>
-        <li><span>Anakeesta</span><b>25 min</b></li>
-        <li><span>Downtown Gatlinburg</span><b>30 min</b></li>
-        <li><span>Great Smoky Mountains National Park</span><b>30 min</b></li>
-        <li><span>McGhee Tyson Airport (TYS)</span><b>45 min</b></li>
-      </ul>
-    </div>
+<section class="book" id="book">
+  <h2>Ready to pick your dates?</h2>
+  <p>Up to 12 guests. Check in from 4 PM, check out by 10 AM.</p>
+  <!-- OWNER: replace this block with your booking calendar, or set BOOKING_URL in script.js -->
+  <div class="slot" data-needed>
+    <p><b>Live calendar and prices</b></p>
+    <p>Guests pick their dates and book here.</p>
   </div>
+  <a class="button" data-book-live hidden>See dates and prices</a>
 </section>
-
-<!-- ============ REVIEWS ============ -->
-<section class="section reviews" id="reviews">
-  <div class="container">
-    <div class="section-head center">
-      <p class="eyebrow">Guest Reviews</p>
-      <h2 class="rating-big">5.0 <span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span></h2>
-      <p class="lead">A guest favorite — every review so far has been five stars.</p>
-    </div>
-    <div class="score-grid">
-      <div class="score"><b>4.9</b><span>Cleanliness</span></div>
-      <div class="score"><b>5.0</b><span>Accuracy</span></div>
-      <div class="score"><b>5.0</b><span>Check-in</span></div>
-      <div class="score"><b>5.0</b><span>Communication</span></div>
-      <div class="score"><b>5.0</b><span>Location</span></div>
-      <div class="score"><b>5.0</b><span>Value</span></div>
-    </div>
-    <div class="review-grid">
-      <article class="review placeholder">
-        <div class="stars sm"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
-        <p>Guest review quote goes here — paste a favorite five-star review from a recent stay.</p>
-        <span class="review-by">Guest name · Month Year</span>
-      </article>
-      <article class="review placeholder">
-        <div class="stars sm"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
-        <p>Guest review quote goes here — something about the hot tub, the views or the game room works well.</p>
-        <span class="review-by">Guest name · Month Year</span>
-      </article>
-      <article class="review placeholder">
-        <div class="stars sm"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
-        <p>Guest review quote goes here — a family or group trip review rounds out the set.</p>
-        <span class="review-by">Guest name · Month Year</span>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CTA ============ -->
-<section class="cta" style="--cta-img:url('https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/3d6da9b0-c5f3-4554-87e7-6facb38c28c8.jpeg?im_w=1920')">
-  <div class="cta-shade"></div>
-  <div class="container cta-content">
-    <svg class="cta-tree"><use href="#tree"/></svg>
-    <h2>Your mountain is waiting.</h2>
-    <p>Book direct for our best rate, flexible communication with your hosts and no platform fees.</p>
-    <div class="hero-actions center">
-      <a href="#book" class="btn btn-rust">Check Availability</a>
-      <a href="#contact" class="btn btn-ghost">Contact Your Hosts</a>
-    </div>
-  </div>
-</section>
-
 </main>
 
-<!-- ============ FOOTER ============ -->
-<footer class="site-footer" id="contact">
-  <div class="container footer-grid">
-    <div class="footer-brand">
-      <svg class="footer-logo"><use href="#logo"/></svg>
-      <p>A four-bedroom Smoky Mountain cabin in Sevierville, Tennessee.</p>
-    </div>
-    <div>
-      <h4>Explore</h4>
-      <a href="#retreat">The Retreat</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#sleeping">Rooms</a>
-      <a href="#amenities">Amenities</a>
-      <a href="#area">The Area</a>
-    </div>
-    <div>
-      <h4>Stay</h4>
-      <a href="#book">Book Direct</a>
-      <a href="#">House Rules</a>
-      <a href="#">Cancellation Policy</a>
-      <a href="#">FAQ</a>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <a href="#">hello@thundermountainretreat.com</a>
-      <a href="#">(000) 000-0000</a>
-      <span>Sevierville, TN 37876</span>
-    </div>
-  </div>
-  <div class="container footer-bottom">
-    <span>© 2026 Thunder Mountain Retreat. All rights reserved.</span>
-    <span>Hosted by Todd · Superhost</span>
-  </div>
+<footer class="foot">
+  <img src="logo.png" width="1028" height="622" alt="Thunder Mountain Retreat" loading="lazy">
+  <p>Sevierville, Tennessee</p>
+  <!-- OWNER: add real email and phone here -->
+  <a href="#top">Back to top</a>
 </footer>
 
-<script>
-  // Header style on scroll + mobile menu (presentation only)
-  const header = document.querySelector('.site-header');
-  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
-  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
-  const toggle = document.querySelector('.nav-toggle');
-  toggle.addEventListener('click', () => {
-    const open = header.classList.toggle('menu-open');
-    toggle.setAttribute('aria-expanded', open);
-  });
-  document.querySelectorAll('.main-nav a').forEach(a => a.addEventListener('click', () => header.classList.remove('menu-open')));
-</script>
+<div class="phone-bar"><span>Sleeps 12</span><a class="button" href="#book" data-book>Check dates</a></div>
+
+<dialog class="viewer" aria-label="Cabin photos">
+  <img alt="">
+  <p aria-live="polite"></p>
+  <div><button type="button" data-step="-1">Previous</button><button type="button" data-step="1">Next</button><button type="button" data-close>Close</button></div>
+</dialog>
 </body>
 </html>
