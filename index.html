@@ -42,7 +42,10 @@
   <h1>A Smoky Mountain <span>cabin for twelve</span></h1>
   <p>Four bedrooms, a hot tub and a fire pit in Sevierville, about 10 minutes from Dollywood. Your group has the whole place.</p>
   <a class="button" href="#book" data-book>Check dates</a>
-  <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1440 1440w" sizes="100vw" width="1200" height="800" alt="Covered deck with a blue sectional and fire table, looking out over the trees and hills" fetchpriority="high">
+  <div class="peak">
+    <svg class="ridge" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,100 22.3,42.6 28.5,57.4 50,0 72.4,57.4 78.2,43.5 100,100" fill="none" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg>
+    <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960" srcset="https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=480 480w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=720 720w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=960 960w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1200 1200w, https://a0.muscache.com/im/pictures/hosting/Hosting-1704324313650762390/original/1f3527f3-63b4-4ac7-b8b3-276c7991e3a4.jpeg?im_w=1440 1440w" sizes="100vw" width="1200" height="800" alt="Covered deck with a blue sectional and fire table, looking out over the trees and hills" fetchpriority="high">
+  </div>
 </section>
 
 <section class="floors" id="floors">
@@ -133,14 +136,19 @@
 </section>
 
 <section class="beds" aria-labelledby="beds-title">
-  <h2 id="beds-title">How all twelve sleep</h2>
+  <div class="crew">
+    <h2 id="beds-title">How many are coming?</h2>
+    <p class="crew-count" aria-hidden="true"><output for="crew">12</output></p>
+    <input type="range" id="crew" min="1" max="12" value="12" aria-label="Number of guests" aria-describedby="crew-note">
+    <p id="crew-note" aria-live="polite">Pairs in the three king suites, six in the bunk room.</p>
+  </div>
   <table role="table">
     <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Bedroom</th><th role="columnheader" scope="col">Floor</th><th role="columnheader" scope="col">Bed</th><th role="columnheader" scope="col">Sleeps</th></tr></thead>
     <tbody role="rowgroup">
-      <tr role="row"><th role="rowheader" scope="row">King suite</th><td role="cell">Main</td><td role="cell">1 king</td><td role="cell">2</td></tr>
-      <tr role="row"><th role="rowheader" scope="row">King suite with tub</th><td role="cell">Upper</td><td role="cell">1 king</td><td role="cell">2</td></tr>
-      <tr role="row"><th role="rowheader" scope="row">King suite</th><td role="cell">Lower</td><td role="cell">1 king</td><td role="cell">2</td></tr>
-      <tr role="row"><th role="rowheader" scope="row">Bunk room</th><td role="cell">Lower</td><td role="cell">3 twin-over-twin bunks</td><td role="cell">6</td></tr>
+      <tr role="row"><th role="rowheader" scope="row">King suite</th><td role="cell">Main</td><td role="cell">1 king</td><td role="cell"><span class="vh">2</span><span class="spots" aria-hidden="true"><span class="bed"><i class="is-on"></i><i class="is-on"></i></span></span></td></tr>
+      <tr role="row"><th role="rowheader" scope="row">King suite with tub</th><td role="cell">Upper</td><td role="cell">1 king</td><td role="cell"><span class="vh">2</span><span class="spots" aria-hidden="true"><span class="bed"><i class="is-on"></i><i class="is-on"></i></span></span></td></tr>
+      <tr role="row"><th role="rowheader" scope="row">King suite</th><td role="cell">Lower</td><td role="cell">1 king</td><td role="cell"><span class="vh">2</span><span class="spots" aria-hidden="true"><span class="bed"><i class="is-on"></i><i class="is-on"></i></span></span></td></tr>
+      <tr role="row"><th role="rowheader" scope="row">Bunk room</th><td role="cell">Lower</td><td role="cell">3 twin-over-twin bunks</td><td role="cell"><span class="vh">6</span><span class="spots" aria-hidden="true"><span class="bed bunk"><i class="is-on"></i><i class="is-on"></i></span><span class="bed bunk"><i class="is-on"></i><i class="is-on"></i></span><span class="bed bunk"><i class="is-on"></i><i class="is-on"></i></span></span></td></tr>
     </tbody>
   </table>
   <p>Every bedroom has its own bath.</p>
@@ -200,17 +208,16 @@
 
 <section class="nearby" id="nearby">
   <h2>Ten minutes from Dollywood</h2>
-  <ul>
-    <li style="--m:10"><span>Dollywood</span><b>10 min</b></li>
-    <li style="--m:15"><span>Pigeon Forge Parkway</span><b>15 min</b></li>
-    <li style="--m:15"><span>The Island in Pigeon Forge</span><b>15 min</b></li>
-    <li style="--m:15"><span>Tanger Outlets Sevierville</span><b>15 min</b></li>
-    <li style="--m:25"><span>Anakeesta</span><b>25 min</b></li>
-    <li style="--m:30"><span>Downtown Gatlinburg</span><b>30 min</b></li>
-    <li style="--m:30"><span>Great Smoky Mountains National Park</span><b>30 min</b></li>
-    <li style="--m:45"><span>Knoxville airport (TYS)</span><b>45 min</b></li>
-  </ul>
-  <p>Approximate driving times from the cabin.</p>
+  <div class="road">
+    <svg viewBox="0 0 90 600" width="90" height="600" aria-hidden="true"><path class="tarmac" d="M45.0 30 L51.5 42 L57.7 54 L63.1 66 L67.4 78 L70.4 90 L71.9 102 L71.7 114 L70.0 126 L66.8 138 L62.4 150 L56.8 162 L50.6 174 L44.1 186 L37.6 198 L31.5 210 L26.2 222 L22.1 234 L19.3 246 L18.1 258 L18.4 270 L20.3 282 L23.7 294 L28.4 306 L34.0 318 L40.3 330 L46.9 342 L53.3 354 L59.3 366 L64.4 378 L68.4 390 L71.0 402 L72.0 414 L71.4 426 L69.3 438 L65.7 450 L60.9 462 L55.1 474 L48.8 486 L42.2 498 L35.8 510 L29.9 522 L24.9 534 L21.2 546 L18.8 558 L18.0 570"/><path class="line" d="M45.0 30 L51.5 42 L57.7 54 L63.1 66 L67.4 78 L70.4 90 L71.9 102 L71.7 114 L70.0 126 L66.8 138 L62.4 150 L56.8 162 L50.6 174 L44.1 186 L37.6 198 L31.5 210 L26.2 222 L22.1 234 L19.3 246 L18.1 258 L18.4 270 L20.3 282 L23.7 294 L28.4 306 L34.0 318 L40.3 330 L46.9 342 L53.3 354 L59.3 366 L64.4 378 L68.4 390 L71.0 402 L72.0 414 L71.4 426 L69.3 438 L65.7 450 L60.9 462 L55.1 474 L48.8 486 L42.2 498 L35.8 510 L29.9 522 L24.9 534 L21.2 546 L18.8 558 L18.0 570"/><path class="home" d="M45.0 6 l20 20 h-6 v18 h-28 v-18 h-6 z"/><circle cx="62.4" cy="150" r="8"/><circle cx="31.5" cy="210" r="8"/><circle cx="40.3" cy="330" r="8"/><circle cx="68.4" cy="390" r="8"/><circle cx="18.0" cy="570" r="8"/></svg>
+    <ol><li style="--y:30px"><b>Start</b><span>The cabin</span></li><li style="--y:150px"><b>10 min</b><span>Dollywood</span></li><li style="--y:210px"><b>15 min</b><span>Pigeon Forge Parkway<br>The Island in Pigeon Forge<br>Tanger Outlets Sevierville</span></li><li style="--y:330px"><b>25 min</b><span>Anakeesta</span></li><li style="--y:390px"><b>30 min</b><span>Downtown Gatlinburg<br>Great Smoky Mountains National Park</span></li><li style="--y:570px"><b>45 min</b><span>Knoxville airport (TYS)</span></li></ol>
+  </div>
+  <p>Stops are spaced by approximate driving time from the cabin.</p>
+</section>
+
+<section class="bears">
+  <img src="photos/bears-1200.webp" srcset="photos/bears-720.webp 720w, photos/bears-1200.webp 1200w" sizes="(max-width: 860px) 100vw, 60vw" width="1200" height="800" alt="Black bears walking through grass at the edge of the woods" loading="lazy" decoding="async">
+  <div><h2>You may have neighbors</h2><p>Black bears are active in the area. Watch from a distance, keep food indoors and use the bear-proof trash cans.</p></div>
 </section>
 
 <section class="words">

@@ -82,6 +82,30 @@ $$('.floor').forEach(floor => {
   });
 });
 
+// Guest slider: one way to share out the real beds, king suites first
+const crew = $('#crew');
+const roomRows = $$('.beds tbody tr').map(row => $$('.bed i', row));
+const fillBeds = () => {
+  const guests = +crew.value;
+  let left = guests;
+  roomRows.forEach(spots => {
+    const here = Math.min(left, spots.length);
+    left -= here;
+    spots.forEach((s, i) => s.classList.toggle('is-on', i < here));
+  });
+  const bunks = guests - 6;
+  $('output[for=crew]').textContent = guests;
+  crew.style.setProperty('--fill', `${(guests - 1) / 11 * 100}%`);
+  $('#crew-note').textContent =
+    guests === 12 ? 'Pairs in the three king suites, six in the bunk room.'
+    : bunks > 0 ? `Pairs in the three king suites, ${bunks} in the bunk room.`
+    : guests > 4 ? 'The three king suites are enough. The bunk room stays free.'
+    : guests > 2 ? 'Two king suites are enough, with two bedrooms to spare.'
+    : 'One king suite is enough. Take your pick of three.';
+};
+crew.addEventListener('input', fillBeds);
+fillBeds();
+
 // Photo viewer
 const viewer = $('.viewer');
 const photos = $$('.strip img');
